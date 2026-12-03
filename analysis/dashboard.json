@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-04",
+ "generated": "2026-12-03",
  "totals": {
-  "works": 2757,
-  "papers_rows": 3405,
-  "authors": 6712,
-  "institutions": 1586,
-  "journals": 682,
-  "preprints_linked": 498
+  "works": 2943,
+  "papers_rows": 3635,
+  "authors": 6982,
+  "institutions": 1630,
+  "journals": 744,
+  "preprints_linked": 533
  },
  "works_by_year": [
   {
@@ -27,173 +27,173 @@
   },
   {
    "year": 2015,
-   "n": 14
+   "n": 15
   },
   {
    "year": 2016,
-   "n": 25
+   "n": 28
   },
   {
    "year": 2017,
-   "n": 53
+   "n": 55
   },
   {
    "year": 2018,
-   "n": 70
+   "n": 73
   },
   {
    "year": 2019,
-   "n": 88
+   "n": 86
   },
   {
    "year": 2020,
-   "n": 138
+   "n": 150
   },
   {
    "year": 2021,
-   "n": 274
+   "n": 279
   },
   {
    "year": 2022,
-   "n": 357
+   "n": 361
   },
   {
    "year": 2023,
-   "n": 422
+   "n": 438
   },
   {
    "year": 2024,
-   "n": 391
+   "n": 427
   },
   {
    "year": 2025,
-   "n": 487
+   "n": 511
   },
   {
    "year": 2026,
-   "n": 420
+   "n": 504
   }
  ],
  "fields": [
   {
    "field": "Psychology",
-   "n_works": 1084,
-   "n_journals": 200,
-   "n_authors": 2766,
+   "n_works": 1129,
+   "n_journals": 204,
+   "n_authors": 2808,
    "first_use": "2013-01-01",
-   "last_use": "2026-11-03"
+   "last_use": "2026-11-25"
   },
   {
    "field": "Neuroscience",
-   "n_works": 740,
-   "n_journals": 170,
-   "n_authors": 2263,
+   "n_works": 759,
+   "n_journals": 173,
+   "n_authors": 2272,
    "first_use": "2014-08-06",
-   "last_use": "2026-11-02"
+   "last_use": "2026-12-01"
   },
   {
    "field": "Computer Science",
-   "n_works": 350,
-   "n_journals": 118,
-   "n_authors": 1197,
+   "n_works": 370,
+   "n_journals": 126,
+   "n_authors": 1256,
    "first_use": "2009-01-01",
-   "last_use": "2026-10-27"
-  },
-  {
-   "field": "Decision Sciences",
-   "n_works": 155,
-   "n_journals": 35,
-   "n_authors": 491,
-   "first_use": "2015-12-31",
-   "last_use": "2026-10-27"
+   "last_use": "2026-11-14"
   },
   {
    "field": "Social Sciences",
-   "n_works": 151,
-   "n_journals": 41,
-   "n_authors": 486,
+   "n_works": 203,
+   "n_journals": 67,
+   "n_authors": 644,
    "first_use": "2014-01-01",
-   "last_use": "2026-10-22"
+   "last_use": "2026-11-30"
+  },
+  {
+   "field": "Decision Sciences",
+   "n_works": 162,
+   "n_journals": 35,
+   "n_authors": 462,
+   "first_use": "2015-12-31",
+   "last_use": "2026-11-09"
   },
   {
    "field": "Arts and Humanities",
-   "n_works": 91,
-   "n_journals": 40,
-   "n_authors": 216,
+   "n_works": 125,
+   "n_journals": 51,
+   "n_authors": 303,
    "first_use": "2016-01-01",
-   "last_use": "2026-10-26"
+   "last_use": "2026-11-23"
   },
   {
    "field": "Medicine",
-   "n_works": 64,
+   "n_works": 59,
    "n_journals": 30,
-   "n_authors": 246,
+   "n_authors": 241,
    "first_use": "2009-03-01",
-   "last_use": "2026-09-02"
-  },
-  {
-   "field": "Engineering",
-   "n_works": 25,
-   "n_journals": 9,
-   "n_authors": 98,
-   "first_use": "2005-01-01",
-   "last_use": "2026-02-04"
-  },
-  {
-   "field": "Mathematics",
-   "n_works": 23,
-   "n_journals": 6,
-   "n_authors": 75,
-   "first_use": "2018-01-01",
-   "last_use": "2026-08-01"
+   "last_use": "2026-11-17"
   },
   {
    "field": "Health Professions",
-   "n_works": 11,
-   "n_journals": 4,
-   "n_authors": 23,
-   "first_use": "2020-07-31",
+   "n_works": 31,
+   "n_journals": 14,
+   "n_authors": 81,
+   "first_use": "2017-11-28",
+   "last_use": "2026-11-23"
+  },
+  {
+   "field": "Economics, Econometrics and Finance",
+   "n_works": 28,
+   "n_journals": 9,
+   "n_authors": 118,
+   "first_use": "2005-01-01",
+   "last_use": "2026-09-16"
+  },
+  {
+   "field": "Business, Management and Accounting",
+   "n_works": 14,
+   "n_journals": 11,
+   "n_authors": 38,
+   "first_use": "2017-01-09",
+   "last_use": "2026-02-27"
+  },
+  {
+   "field": "Engineering",
+   "n_works": 13,
+   "n_journals": 5,
+   "n_authors": 43,
+   "first_use": "2017-09-15",
+   "last_use": "2025-09-27"
+  },
+  {
+   "field": "Physics and Astronomy",
+   "n_works": 10,
+   "n_journals": 3,
+   "n_authors": 44,
+   "first_use": "2021-10-28",
    "last_use": "2026-02-21"
   },
   {
    "field": "Environmental Science",
    "n_works": 8,
    "n_journals": 2,
-   "n_authors": 17,
+   "n_authors": 21,
    "first_use": "2021-04-15",
-   "last_use": "2025-04-25"
+   "last_use": "2026-06-22"
   },
   {
-   "field": "Business, Management and Accounting",
-   "n_works": 6,
-   "n_journals": 5,
-   "n_authors": 18,
-   "first_use": "2019-01-01",
-   "last_use": "2026-02-16"
-  },
-  {
-   "field": "Economics, Econometrics and Finance",
-   "n_works": 6,
-   "n_journals": 0,
-   "n_authors": 19,
-   "first_use": "2019-07-03",
-   "last_use": "2022-12-19"
-  },
-  {
-   "field": "Physics and Astronomy",
-   "n_works": 6,
+   "field": "Mathematics",
+   "n_works": 8,
    "n_journals": 2,
-   "n_authors": 15,
-   "first_use": "2021-10-28",
-   "last_use": "2025-07-24"
+   "n_authors": 28,
+   "first_use": "2018-01-01",
+   "last_use": "2026-05-15"
   },
   {
-   "field": "Biochemistry, Genetics and Molecular Biology",
-   "n_works": 4,
-   "n_journals": 1,
-   "n_authors": 15,
-   "first_use": "2024-01-01",
-   "last_use": "2026-03-19"
+   "field": "Agricultural and Biological Sciences",
+   "n_works": 5,
+   "n_journals": 3,
+   "n_authors": 27,
+   "first_use": "2019-07-24",
+   "last_use": "2026-08-26"
   },
   {
    "field": "Nursing",
@@ -202,79 +202,63 @@
    "n_authors": 16,
    "first_use": "2022-11-04",
    "last_use": "2024-08-22"
-  },
-  {
-   "field": "Agricultural and Biological Sciences",
-   "n_works": 3,
-   "n_journals": 2,
-   "n_authors": 10,
-   "first_use": "2019-07-24",
-   "last_use": "2026-08-26"
-  },
-  {
-   "field": "Veterinary",
-   "n_works": 1,
-   "n_journals": 0,
-   "n_authors": 11,
-   "first_use": "2025-06-06",
-   "last_use": "2025-06-06"
   }
  ],
  "top_journals": [
   {
    "name": "PsyArXiv",
-   "n_papers": 254,
+   "n_papers": 253,
    "first_use": "2017-03-03",
-   "last_use": "2026-08-30",
+   "last_use": "2026-11-06",
    "field": "Neuroscience"
   },
   {
    "name": "Behavior Research Methods",
-   "n_papers": 96,
+   "n_papers": 98,
    "first_use": "2014-03-28",
-   "last_use": "2026-10-19",
-   "field": "Psychology"
-  },
-  {
-   "name": "OSF Preprints",
-   "n_papers": 70,
-   "first_use": "2016-04-08",
-   "last_use": "2026-10-29",
-   "field": "Neuroscience"
+   "last_use": "2026-11-30",
+   "field": "Computer Science"
   },
   {
    "name": "Cognition",
-   "n_papers": 69,
+   "n_papers": 71,
    "first_use": "2017-02-15",
    "last_use": "2026-10-01",
    "field": "Psychology"
   },
   {
-   "name": "arXiv (Cornell University)",
-   "n_papers": 65,
-   "first_use": "2015-12-31",
-   "last_use": "2026-10-27",
-   "field": "Computer Science"
-  },
-  {
-   "name": "bioRxiv (Cold Spring Harbor Laboratory)",
-   "n_papers": 63,
-   "first_use": "2017-09-15",
-   "last_use": "2026-11-02",
-   "field": "Neuroscience"
+   "name": "OSF Preprints",
+   "n_papers": 69,
+   "first_use": "2016-04-08",
+   "last_use": "2026-11-23",
+   "field": "Psychology"
   },
   {
    "name": "Scientific Reports",
-   "n_papers": 62,
+   "n_papers": 64,
    "first_use": "2016-09-13",
-   "last_use": "2026-10-22",
+   "last_use": "2026-11-28",
    "field": "Neuroscience"
   },
   {
+   "name": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "n_papers": 61,
+   "first_use": "2017-11-01",
+   "last_use": "2026-11-16",
+   "field": "Neuroscience"
+  },
+  {
+   "name": "Proceedings of the Annual Meeting of the Cognitive Science Society",
+   "n_papers": 61,
+   "first_use": "2013-01-01",
+   "last_use": "2026-11-23",
+   "field": "Psychology"
+  },
+  {
    "name": "Attention Perception & Psychophysics",
-   "n_papers": 46,
+   "n_papers": 47,
    "first_use": "2016-02-04",
-   "last_use": "2026-11-02",
+   "last_use": "2026-11-01",
    "field": "Psychology"
   },
   {
@@ -285,8 +269,15 @@
    "field": "Psychology"
   },
   {
+   "name": "arXiv",
+   "n_papers": 45,
+   "first_use": "2015-12-31",
+   "last_use": "2026-11-18",
+   "field": "Computer Science"
+  },
+  {
    "name": "Psychonomic Bulletin & Review",
-   "n_papers": 44,
+   "n_papers": 45,
    "first_use": "2016-07-06",
    "last_use": "2026-09-29",
    "field": "Psychology"
@@ -295,7 +286,7 @@
    "name": "Memory & Cognition",
    "n_papers": 42,
    "first_use": "2018-04-30",
-   "last_use": "2026-11-03",
+   "last_use": "2026-10-01",
    "field": "Psychology"
   },
   {
@@ -306,17 +297,17 @@
    "field": "Neuroscience"
   },
   {
-   "name": "eScholarship (California Digital Library)",
-   "n_papers": 38,
-   "first_use": "2013-01-01",
-   "last_use": "2026-09-11",
+   "name": "Quarterly Journal of Experimental Psychology",
+   "n_papers": 35,
+   "first_use": "2020-02-04",
+   "last_use": "2026-08-28",
    "field": "Psychology"
   },
   {
-   "name": "Quarterly Journal of Experimental Psychology",
-   "n_papers": 33,
-   "first_use": "2020-01-14",
-   "last_use": "2026-08-28",
+   "name": "Journal of Experimental Psychology General",
+   "n_papers": 30,
+   "first_use": "2017-09-15",
+   "last_use": "2026-07-01",
    "field": "Psychology"
   },
   {
@@ -328,10 +319,24 @@
   },
   {
    "name": "Journal of anomalistics",
-   "n_papers": 28,
+   "n_papers": 29,
    "first_use": "2024-06-30",
-   "last_use": "2025-07-24",
+   "last_use": "2025-07-30",
    "field": "Psychology"
+  },
+  {
+   "name": "eLife",
+   "n_papers": 28,
+   "first_use": "2017-11-21",
+   "last_use": "2026-07-22",
+   "field": "Neuroscience"
+  },
+  {
+   "name": "theses.fr (ABES)",
+   "n_papers": 26,
+   "first_use": "2016-07-01",
+   "last_use": "2025-06-05",
+   "field": "Neuroscience"
   },
   {
    "name": "Communications Psychology",
@@ -343,61 +348,46 @@
   {
    "name": "Journal of Cognition",
    "n_papers": 25,
-   "first_use": "2019-01-01",
+   "first_use": "2019-08-02",
    "last_use": "2026-07-24",
    "field": "Psychology"
   },
   {
-   "name": "eLife",
-   "n_papers": 24,
-   "first_use": "2017-11-21",
-   "last_use": "2026-07-13",
-   "field": "Neuroscience"
-  },
-  {
-   "name": "Journal of Experimental Psychology General",
-   "n_papers": 24,
-   "first_use": "2018-11-28",
-   "last_use": "2026-01-26",
-   "field": "Psychology"
-  },
-  {
-   "name": "SSRN Electronic Journal",
-   "n_papers": 23,
-   "first_use": "2022-01-01",
-   "last_use": "2026-01-01",
-   "field": "Psychology"
-  },
-  {
    "name": "Journal of Memory and Language",
-   "n_papers": 22,
+   "n_papers": 24,
    "first_use": "2018-06-11",
    "last_use": "2026-10-20",
    "field": "Psychology"
   },
   {
+   "name": "Journal of Experimental Psychology Learning Memory and Cognition",
+   "n_papers": 22,
+   "first_use": "2018-10-01",
+   "last_use": "2026-11-01",
+   "field": "Neuroscience"
+  },
+  {
    "name": "Open Mind",
-   "n_papers": 21,
+   "n_papers": 22,
    "first_use": "2020-01-01",
-   "last_use": "2026-01-01",
+   "last_use": "2026-07-17",
    "field": "Computer Science"
   },
   {
    "name": "Psychological Research",
-   "n_papers": 20,
+   "n_papers": 22,
    "first_use": "2020-11-12",
-   "last_use": "2026-02-07",
+   "last_use": "2026-11-23",
    "field": "Neuroscience"
-  },
-  {
-   "name": "Consciousness and Cognition",
-   "n_papers": 19,
-   "first_use": "2019-09-12",
-   "last_use": "2026-10-16",
-   "field": "Psychology"
   }
  ],
  "top_institutions": [
+  {
+   "name": "Centre National de la Recherche Scientifique",
+   "n_papers": 93,
+   "first_use": "2016-07-13",
+   "last_use": "2026-11-23"
+  },
   {
    "name": "University College London",
    "n_papers": 92,
@@ -405,148 +395,142 @@
    "last_use": "2026-11-02"
   },
   {
-   "name": "Centre National de la Recherche Scientifique",
-   "n_papers": 89,
-   "first_use": "2016-07-13",
-   "last_use": "2026-10-09"
-  },
-  {
    "name": "University of Tübingen",
-   "n_papers": 85,
+   "n_papers": 86,
    "first_use": "2018-07-01",
-   "last_use": "2026-09-18"
+   "last_use": "2026-11-23"
   },
   {
    "name": "Ghent University",
-   "n_papers": 71,
+   "n_papers": 79,
    "first_use": "2019-06-26",
-   "last_use": "2026-10-14"
+   "last_use": "2026-11-03"
   },
   {
    "name": "Princeton University",
-   "n_papers": 66,
+   "n_papers": 68,
    "first_use": "2018-03-02",
    "last_use": "2026-10-27"
   },
   {
    "name": "University of Edinburgh",
-   "n_papers": 64,
+   "n_papers": 68,
    "first_use": "2017-02-15",
    "last_use": "2026-10-20"
   },
   {
    "name": "University of Cambridge",
-   "n_papers": 60,
+   "n_papers": 63,
    "first_use": "2017-11-21",
    "last_use": "2026-09-29"
   },
   {
    "name": "Stanford University",
-   "n_papers": 59,
+   "n_papers": 58,
    "first_use": "2016-04-26",
    "last_use": "2026-09-18"
   },
   {
    "name": "UNSW Sydney",
-   "n_papers": 57,
-   "first_use": "2018-08-24",
+   "n_papers": 58,
+   "first_use": "2015-01-01",
    "last_use": "2026-09-01"
   },
   {
    "name": "University of Oxford",
-   "n_papers": 53,
+   "n_papers": 55,
    "first_use": "2015-07-23",
-   "last_use": "2026-09-24"
+   "last_use": "2026-11-18"
   },
   {
    "name": "Harvard University",
-   "n_papers": 50,
+   "n_papers": 53,
    "first_use": "2016-02-04",
    "last_use": "2026-10-15"
   },
   {
    "name": "Yale University",
+   "n_papers": 52,
+   "first_use": "2015-08-27",
+   "last_use": "2026-11-18"
+  },
+  {
+   "name": "University of Chicago",
    "n_papers": 49,
-   "first_use": "2015-08-26",
-   "last_use": "2026-09-29"
+   "first_use": "2016-07-06",
+   "last_use": "2026-11-16"
+  },
+  {
+   "name": "Humboldt-Universität zu Berlin",
+   "n_papers": 48,
+   "first_use": "2020-11-01",
+   "last_use": "2026-11-01"
   },
   {
    "name": "Inserm",
-   "n_papers": 47,
+   "n_papers": 48,
    "first_use": "2020-07-31",
    "last_use": "2026-08-27"
   },
   {
    "name": "University of Toronto",
-   "n_papers": 47,
+   "n_papers": 45,
    "first_use": "2017-08-17",
    "last_use": "2026-10-12"
   },
   {
-   "name": "University of Chicago",
-   "n_papers": 46,
-   "first_use": "2016-07-06",
-   "last_use": "2026-09-18"
-  },
-  {
-   "name": "Humboldt-Universität zu Berlin",
-   "n_papers": 45,
-   "first_use": "2020-11-01",
-   "last_use": "2026-09-05"
+   "name": "The University of Melbourne",
+   "n_papers": 44,
+   "first_use": "2019-04-01",
+   "last_use": "2026-11-09"
   },
   {
    "name": "University of Zurich",
-   "n_papers": 42,
+   "n_papers": 44,
    "first_use": "2019-09-17",
-   "last_use": "2026-10-09"
-  },
-  {
-   "name": "The University of Melbourne",
-   "n_papers": 41,
-   "first_use": "2019-01-01",
-   "last_use": "2026-09-01"
-  },
-  {
-   "name": "New York University",
-   "n_papers": 38,
-   "first_use": "2015-12-31",
-   "last_use": "2026-10-26"
+   "last_use": "2026-11-23"
   },
   {
    "name": "Indiana University",
-   "n_papers": 38,
+   "n_papers": 42,
    "first_use": "2014-01-01",
-   "last_use": "2026-10-12"
+   "last_use": "2026-11-17"
   },
   {
    "name": "McGill University",
-   "n_papers": 38,
+   "n_papers": 42,
    "first_use": "2017-01-01",
    "last_use": "2026-11-02"
   },
   {
    "name": "Massachusetts Institute of Technology",
-   "n_papers": 37,
-   "first_use": "2017-03-03",
+   "n_papers": 42,
+   "first_use": "2017-01-01",
    "last_use": "2026-10-30"
   },
   {
    "name": "The University of Sydney",
-   "n_papers": 36,
+   "n_papers": 39,
    "first_use": "2019-05-10",
    "last_use": "2026-09-24"
   },
   {
-   "name": "University of Groningen",
-   "n_papers": 35,
-   "first_use": "2018-04-25",
-   "last_use": "2026-05-29"
+   "name": "New York University",
+   "n_papers": 38,
+   "first_use": "2015-12-31",
+   "last_use": "2026-11-17"
   },
   {
-   "name": "MRC Cognition and Brain Sciences Unit",
-   "n_papers": 35,
-   "first_use": "2018-01-03",
-   "last_use": "2026-09-29"
+   "name": "Université Paris Sciences et Lettres",
+   "n_papers": 37,
+   "first_use": "2019-07-19",
+   "last_use": "2026-07-20"
+  },
+  {
+   "name": "University of Groningen",
+   "n_papers": 36,
+   "first_use": "2018-04-25",
+   "last_use": "2026-05-29"
   }
  ],
  "top_authors": [
@@ -558,21 +542,33 @@
   },
   {
    "name": "Joshua R. de Leeuw",
-   "n_papers": 28,
+   "n_papers": 29,
    "first_use": "2014-01-01",
-   "last_use": "2025-10-13"
+   "last_use": "2026-11-06"
+  },
+  {
+   "name": "Ian Grant Mackenzie",
+   "n_papers": 23,
+   "first_use": "2021-10-01",
+   "last_use": "2026-08-22"
+  },
+  {
+   "name": "Barbara Kaup",
+   "n_papers": 22,
+   "first_use": "2021-02-12",
+   "last_use": "2026-11-23"
   },
   {
    "name": "Joshua K. Hartshorne",
    "n_papers": 22,
    "first_use": "2017-05-04",
-   "last_use": "2025-01-01"
+   "last_use": "2025-07-01"
   },
   {
-   "name": "Ian Grant Mackenzie",
-   "n_papers": 20,
-   "first_use": "2021-10-01",
-   "last_use": "2026-08-22"
+   "name": "Dezső Németh",
+   "n_papers": 21,
+   "first_use": "2022-05-05",
+   "last_use": "2026-08-04"
   },
   {
    "name": "Victor Mittelstädt",
@@ -581,13 +577,13 @@
    "last_use": "2026-08-22"
   },
   {
-   "name": "Barbara Kaup",
+   "name": "Thomas L. Griffiths",
    "n_papers": 20,
-   "first_use": "2021-02-12",
-   "last_use": "2025-09-08"
+   "first_use": "2017-06-30",
+   "last_use": "2026-10-27"
   },
   {
-   "name": "Dezső Németh",
+   "name": "Teodóra Vékony",
    "n_papers": 20,
    "first_use": "2022-05-05",
    "last_use": "2026-08-04"
@@ -599,28 +595,22 @@
    "last_use": "2026-09-08"
   },
   {
-   "name": "Thomas L. Griffiths",
-   "n_papers": 19,
-   "first_use": "2017-07-25",
-   "last_use": "2026-10-27"
-  },
-  {
-   "name": "Teodóra Vékony",
-   "n_papers": 19,
-   "first_use": "2022-05-05",
-   "last_use": "2026-08-04"
-  },
-  {
    "name": "Jennifer Culbertson",
-   "n_papers": 18,
+   "n_papers": 19,
    "first_use": "2020-08-03",
-   "last_use": "2026-04-16"
+   "last_use": "2026-07-17"
   },
   {
-   "name": "Tobias Gerstenberg",
+   "name": "Senne Braem",
+   "n_papers": 19,
+   "first_use": "2020-11-06",
+   "last_use": "2026-08-28"
+  },
+  {
+   "name": "Cognitive Science Society 2025",
    "n_papers": 18,
-   "first_use": "2021-07-14",
-   "last_use": "2026-09-18"
+   "first_use": "2025-06-18",
+   "last_use": "2025-06-18"
   },
   {
    "name": "Georg Halbeisen",
@@ -629,22 +619,28 @@
    "last_use": "2026-07-09"
   },
   {
-   "name": "Cognitive Science Society 2025",
-   "n_papers": 17,
-   "first_use": "2025-06-18",
-   "last_use": "2025-06-18"
-  },
-  {
    "name": "Georgios Paslakis",
    "n_papers": 17,
    "first_use": "2022-08-13",
    "last_use": "2026-07-09"
   },
   {
-   "name": "Senne Braem",
+   "name": "Tobias Gerstenberg",
+   "n_papers": 17,
+   "first_use": "2021-07-14",
+   "last_use": "2026-09-18"
+  },
+  {
+   "name": "Ben Rhodri Newell",
+   "n_papers": 17,
+   "first_use": "2019-07-25",
+   "last_use": "2026-05-26"
+  },
+  {
+   "name": "Zhang Chen",
    "n_papers": 16,
-   "first_use": "2020-11-06",
-   "last_use": "2026-08-28"
+   "first_use": "2019-08-20",
+   "last_use": "2026-11-03"
   },
   {
    "name": "Kenny Smith",
@@ -653,46 +649,34 @@
    "last_use": "2026-10-20"
   },
   {
-   "name": "Ben Rhodri Newell",
-   "n_papers": 16,
-   "first_use": "2019-07-25",
-   "last_use": "2026-05-26"
-  },
-  {
-   "name": "Jessica C. Lee",
-   "n_papers": 16,
-   "first_use": "2019-10-03",
-   "last_use": "2026-01-01"
-  },
-  {
-   "name": "Zhang Chen",
-   "n_papers": 15,
-   "first_use": "2019-08-20",
-   "last_use": "2026-08-28"
-  },
-  {
    "name": "Simon Kirby",
-   "n_papers": 15,
+   "n_papers": 16,
    "first_use": "2021-01-01",
    "last_use": "2026-04-16"
   },
   {
+   "name": "Jessica C. Lee",
+   "n_papers": 16,
+   "first_use": "2020-06-01",
+   "last_use": "2026-07-17"
+  },
+  {
+   "name": "Marcel Braß",
+   "n_papers": 15,
+   "first_use": "2019-07-03",
+   "last_use": "2026-01-27"
+  },
+  {
    "name": "Frederick Verbruggen",
    "n_papers": 15,
-   "first_use": "2020-01-01",
+   "first_use": "2020-01-17",
    "last_use": "2025-04-16"
   },
   {
    "name": "Fritz Günther",
    "n_papers": 15,
-   "first_use": "2020-01-14",
+   "first_use": "2020-02-04",
    "last_use": "2026-09-05"
-  },
-  {
-   "name": "Daniel Bennett",
-   "n_papers": 14,
-   "first_use": "2021-04-12",
-   "last_use": "2026-08-05"
   },
   {
    "name": "Robert L. Goldstone",

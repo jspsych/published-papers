@@ -1,19 +1,17 @@
 field,n_works,n_journals,n_authors,first_use,last_use
-Psychology,1084,200,2766,2013-01-01,2026-11-03
-Neuroscience,740,170,2263,2014-08-06,2026-11-02
-Computer Science,350,118,1197,2009-01-01,2026-10-27
-Decision Sciences,155,35,491,2015-12-31,2026-10-27
-Social Sciences,151,41,486,2014-01-01,2026-10-22
-Arts and Humanities,91,40,216,2016-01-01,2026-10-26
-Medicine,64,30,246,2009-03-01,2026-09-02
-Engineering,25,9,98,2005-01-01,2026-02-04
-Mathematics,23,6,75,2018-01-01,2026-08-01
-Health Professions,11,4,23,2020-07-31,2026-02-21
-Environmental Science,8,2,17,2021-04-15,2025-04-25
-"Business, Management and Accounting",6,5,18,2019-01-01,2026-02-16
-"Economics, Econometrics and Finance",6,0,19,2019-07-03,2022-12-19
-Physics and Astronomy,6,2,15,2021-10-28,2025-07-24
-"Biochemistry, Genetics and Molecular Biology",4,1,15,2024-01-01,2026-03-19
+Psychology,1129,204,2808,2013-01-01,2026-11-25
+Neuroscience,759,173,2272,2014-08-06,2026-12-01
+Computer Science,370,126,1256,2009-01-01,2026-11-14
+Social Sciences,203,67,644,2014-01-01,2026-11-30
+Decision Sciences,162,35,462,2015-12-31,2026-11-09
+Arts and Humanities,125,51,303,2016-01-01,2026-11-23
+Medicine,59,30,241,2009-03-01,2026-11-17
+Health Professions,31,14,81,2017-11-28,2026-11-23
+"Economics, Econometrics and Finance",28,9,118,2005-01-01,2026-09-16
+"Business, Management and Accounting",14,11,38,2017-01-09,2026-02-27
+Engineering,13,5,43,2017-09-15,2025-09-27
+Physics and Astronomy,10,3,44,2021-10-28,2026-02-21
+Environmental Science,8,2,21,2021-04-15,2026-06-22
+Mathematics,8,2,28,2018-01-01,2026-05-15
+Agricultural and Biological Sciences,5,3,27,2019-07-24,2026-08-26
 Nursing,4,1,16,2022-11-04,2024-08-22
-Agricultural and Biological Sciences,3,2,10,2019-07-24,2026-08-26
-Veterinary,1,0,11,2025-06-06,2025-06-06
